@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mytasks-cache-v2';
+const CACHE_NAME = 'mytasks-cache-v3-brand';
 
 const FILES_TO_CACHE = [
   './',
